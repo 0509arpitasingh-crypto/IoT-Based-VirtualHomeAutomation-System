@@ -1,13 +1,14 @@
 #define BLYNK_TEMPLATE_ID "TMPL30TtG4XIK"
 #define BLYNK_TEMPLATE_NAME "IoT Based Virtual Home Automation System"
-#define BLYNK_AUTH_TOKEN "J6dFRI-y-xkiQ9Eebm_eOhqTvxn4VvOl"
+#define BLYNK_AUTH_TOKEN "Your_Token_ID"
 
 #include <WiFi.h>
+#include <WiFiClient.h>
 #include <BlynkSimpleEsp32.h>
 
 //wifi credentials
-char ssid[] = "Airtel_Kuna_5246";
-char pass[] = "air13419";
+char ssid[] = "Wokwi-GUEST";
+char pass[] = "";
 
 //output pins
 #define BEDROOM_LIGHT 2
