@@ -84,7 +84,7 @@ Open the Arduino sketch and replace the placeholder values with your own credent
 ```cpp
 #define BLYNK_TEMPLATE_ID "TMPL30TtG4XIK"
 #define BLYNK_TEMPLATE_NAME "IoT Based Virtual Home Automation System"
-#define BLYNK_AUTH_TOKEN "J6dFRI-y-xkiQ9Eebm_eOhqTvxn4VvOl"
+#define BLYNK_AUTH_TOKEN "Your_Token_ID"
 
 #include <WiFi.h>
 #include <WiFiClient.h>
